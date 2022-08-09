@@ -1,6 +1,6 @@
 import React from 'react'
 import styled from 'styled-components';
-
+import Logowhite from './Img/PNG/Logowhite.png'
 
 
 const Nav = styled.div`
@@ -17,14 +17,12 @@ const Nav = styled.div`
 const Left = styled.div`
   flex: 1;
   text-align: center;
-  color: red;
   `;
 
 const Logo = styled.h1`
-font-size: 30px;
-  font-family: sans-serif;
-  text-transform: capitalize;
-  letter-spacing: 2px;
+  font-size: 50px;
+  font-family: 'Oleo Script Swash Caps', cursive;
+  
 `;
 const Items = styled.div`
   display: flex;
@@ -33,8 +31,8 @@ const Items = styled.div`
 `;
 
 const Link = styled.div`
-  font-size: 18px;
-  font-family: sans-serif;
+  font-size: 20px;
+
   margin: 0px 5%;
   &::after{
     content: " ";
@@ -53,7 +51,7 @@ const Navbar = () => {
     <div>
         <Nav>
             <Left>
-                <Logo>Cannon</Logo>
+                <Logo>Lillia</Logo>
             </Left>
 
             <Items>
